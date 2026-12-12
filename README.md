@@ -180,6 +180,6 @@ ln -s ncbi_dataset/data/GCF_003073255.1/genomic.gbff ./QST713.gbk
 The resulting Parsnp output file [parsnp.ggr](./harvest/parsnp.ggr) can then be opened in Gingr and the variants exported in VCF format:
 - [variants.vcf](./harvest/variants.vcf)
 
-  
+## Related research
 
-
+See [Pea biocontrol bacteria](https://github.com/davidjstudholme/pea-biocontrol-bacteria) for separate published work on bacterial biocontrol of downy mildew in pea. The projects are complementary; this link does not imply that the same strains or assemblies were used.
