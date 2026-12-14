@@ -183,3 +183,7 @@ The resulting Parsnp output file [parsnp.ggr](./harvest/parsnp.ggr) can then be 
 ## Related research
 
 See [Pea biocontrol bacteria](https://github.com/davidjstudholme/pea-biocontrol-bacteria) for separate published work on bacterial biocontrol of downy mildew in pea. The projects are complementary; this link does not imply that the same strains or assemblies were used.
+
+---
+
+[David J. Studholme](https://github.com/davidjstudholme) · [Research catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md)
